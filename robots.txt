@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sikandervp-hash.github.io/sitemap.xml
